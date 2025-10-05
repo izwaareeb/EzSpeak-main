@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8"> <!-- Ensure proper rendering of symbols -->
+    <title>EzSpeak Popup</title>
+    <link rel="stylesheet" href="../../styles/popup.css">
+</head>
+
+
+
+
+<body>
+    <div class="top-nav">
+        <!-- Icon stays left -->
+        <div class="app-icon">
+            <img src="../../assets/test.jpg" alt="EzSpeak logo">
+        </div>
+        <!-- Centered independently across full width -->
+        <span class="app-name header-centered">Welcome to <span class="brand-gradient">EzSpeak</span>!</span>
+    </div>
+
+    <div class="content">
+        <!-- Abstract shapes -->
+        <div class="shape-1"></div>
+        <div class="shape-2"></div>
+        <div class="shape-3"></div>
+
+        
+        <div class="text-content">
+            <p class="subtitle"><span class="tagline">Live transcription, translation & AI translated voice from any tab.</span></p>
+            <ul class="benefits">
+                <li><span class="benefit-label">Designed for browser meetings:</span> class, business, friends, language exchange</li>
+                <li><span class="benefit-label">Platform independent:</span> Zoom, Google Meet, Microsoft Teams</li>
+                <li><span class="benefit-label">Works anywhere speech plays in a Chrome tab:</span> Try Twitch, YouTube, Discord</li>
+            </ul>
+
+            <div class="feature-item">
+                <span>Translate to</span>
+            </div>
+
+            <div class="language-section">
+                <select id="translationSelect">
+                    <option value="">-- Select language --</option>
+                    <option value="ur-PK">اردو (Urdu)</option>
+                    <option value="pa-IN">ਪੰਜਾਬੀ (Punjabi)</option>
+                    <option value="ps-AF">پښتو (Pashto)</option>
+                    <option value="en-US">English</option>
+                </select>
+            </div>
+        </div>
+
+        <button id="openSidePanelBtn" class="get-started-btn" disabled>Get Started</button>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
